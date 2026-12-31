@@ -1,0 +1,6 @@
+{
+  "name": "KreatorFrame — Studio Video Konten Kreator",
+  "description": "Web dan app konten kreator untuk membuat, mengedit, dan membagikan video dari prompt atau video yang tersedia ke Facebook, YouTube, Instagram, dan TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
